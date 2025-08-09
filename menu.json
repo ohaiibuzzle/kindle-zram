@@ -1,0 +1,44 @@
+{
+    "items": [
+        {
+            "name": "Set ZRAM Size",
+            "priority": -998,
+            "items": [
+                {
+                    "name": "128M (default)",
+                    "priority": 1,
+                    "action": "bin/set_zram.sh",
+                    "params": "128M",
+                    "exitmenu": false
+                },
+                {
+                    "name": "256M",
+                    "priority": 2,
+                    "action": "bin/set_zram.sh",
+                    "params": "256M",
+                    "exitmenu": false
+                },
+                {
+                    "name": "512M",
+                    "priority": 3,
+                    "action": "bin/set_zram.sh",
+                    "params": "512M",
+                    "exitmenu": false
+                },
+                {
+                    "name": "1G",
+                    "priority": 4,
+                    "action": "bin/set_zram.sh",
+                    "params": "1G",
+                    "exitmenu": false
+                },
+                {
+                    "name": "Relax browser memlimit",
+                    "priority": 5,
+                    "action": "bin/derestrict_browser.sh",
+                    "exitmenu": false
+                }
+            ]
+        }
+    ]
+}
